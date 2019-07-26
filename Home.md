@@ -1,0 +1,1 @@
+Quality controls for GWAS data before imputation of STR using the 1000 genomes reference panel published by [Saini et al. 2018](https://www.nature.com/articles/s41467-018-06694-0) Next steps include manipulation of imputed data and association analysis against target phenotype.
